@@ -1,0 +1,77 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "customer_name": {
+      "type": "string",
+      "description": "Nome do cliente"
+    },
+    "customer_phone": {
+      "type": "string",
+      "description": "Telefone"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "product_name": {
+            "type": "string"
+          },
+          "size": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "price": {
+            "type": "number"
+          }
+        }
+      },
+      "description": "Itens do pedido"
+    },
+    "total": {
+      "type": "number",
+      "description": "Total"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Novo",
+        "Em atendimento",
+        "Separado",
+        "Finalizado",
+        "Cancelado"
+      ],
+      "default": "Novo",
+      "description": "Status"
+    },
+    "delivery_type": {
+      "type": "string",
+      "enum": [
+        "Retirada",
+        "Entrega"
+      ],
+      "description": "Tipo de entrega"
+    },
+    "address": {
+      "type": "string",
+      "description": "Endere\u00e7o"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Observa\u00e7\u00f5es"
+    }
+  },
+  "required": [
+    "customer_name",
+    "customer_phone"
+  ]
+}

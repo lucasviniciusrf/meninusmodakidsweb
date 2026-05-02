@@ -1,0 +1,112 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do produto"
+    },
+    "slug": {
+      "type": "string",
+      "description": "Slug do produto para URL"
+    },
+    "short_description": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o curta"
+    },
+    "full_description": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o completa"
+    },
+    "category": {
+      "type": "string",
+      "description": "Categoria do produto"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "Menina",
+        "Menino",
+        "Unissex"
+      ],
+      "description": "G\u00eanero"
+    },
+    "age_range": {
+      "type": "string",
+      "enum": [
+        "Beb\u00ea",
+        "Infantil",
+        "Teen"
+      ],
+      "description": "Faixa et\u00e1ria"
+    },
+    "brand": {
+      "type": "string",
+      "description": "Marca"
+    },
+    "price": {
+      "type": "number",
+      "description": "Pre\u00e7o"
+    },
+    "promotional_price": {
+      "type": "number",
+      "description": "Pre\u00e7o promocional"
+    },
+    "sizes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tamanhos dispon\u00edveis"
+    },
+    "colors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Cores dispon\u00edveis"
+    },
+    "stock": {
+      "type": "number",
+      "description": "Estoque"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "URLs das imagens"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Produto ativo"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Produto em destaque"
+    },
+    "is_promotion": {
+      "type": "boolean",
+      "default": false,
+      "description": "Produto em promo\u00e7\u00e3o"
+    },
+    "is_new": {
+      "type": "boolean",
+      "default": false,
+      "description": "Produto novo"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags"
+    }
+  },
+  "required": [
+    "name",
+    "price"
+  ]
+}

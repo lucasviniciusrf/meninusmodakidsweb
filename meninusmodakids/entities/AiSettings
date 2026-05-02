@@ -1,0 +1,26 @@
+{
+  "name": "AiSettings",
+  "type": "object",
+  "properties": {
+    "enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "assistant_name": {
+      "type": "string"
+    },
+    "welcome_message": {
+      "type": "string"
+    },
+    "tone": {
+      "type": "string"
+    },
+    "rules": {
+      "type": "string"
+    },
+    "faq": {
+      "type": "string"
+    }
+  },
+  "required": []
+}

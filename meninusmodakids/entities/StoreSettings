@@ -1,0 +1,45 @@
+{
+  "name": "StoreSettings",
+  "type": "object",
+  "properties": {
+    "store_name": {
+      "type": "string"
+    },
+    "slogan": {
+      "type": "string"
+    },
+    "whatsapp": {
+      "type": "string"
+    },
+    "instagram": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "opening_hours": {
+      "type": "string"
+    },
+    "logo_url": {
+      "type": "string"
+    },
+    "banner_url": {
+      "type": "string"
+    },
+    "home_title": {
+      "type": "string"
+    },
+    "home_subtitle": {
+      "type": "string"
+    },
+    "footer_text": {
+      "type": "string"
+    },
+    "exchange_policy": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_name"
+  ]
+}
